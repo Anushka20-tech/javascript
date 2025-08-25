@@ -1,0 +1,17 @@
+let person = {
+    name: "Anushka",
+    age: 20,
+    city: "Delhi"
+};
+
+// Step 2: Print using dot notation
+console.log("Using Dot Notation:");
+console.log("Name: " + person.name);
+console.log("Age: " + person.age);
+console.log("City: " + person.city);
+
+// Step 3: Print using bracket notation
+console.log("Using Bracket Notation:");
+console.log("Name: " + person["name"]);
+console.log("Age: " + person["age"]);
+console.log("City: " + person["city"]);
